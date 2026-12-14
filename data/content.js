@@ -53,7 +53,7 @@ window.SITE = {
        summary     نبذة مختصرة تظهر في صفحة التفاصيل
        tasks       الأعمال التي نُفذت
        cover       صورة غلاف اختيارية؛ عند تركها فارغة يظهر غلاف تجريدي
-       art         شكل الغلاف التجريدي: flow | quad | arches | orbit | dialog | loop
+       art         شكل الغلاف التجريدي: flow | quad | arches | orbit | dialog | loop | wave
        tone        لون الغلاف التجريدي: saffron | mint | clay | sky | paper | ink
        images      صور المعرض: [{ src: 'assets/images/projects/x/1.jpg', alt: 'وصف الصورة', caption: '' }]
        links       روابط المشروع: [{ label: 'المتجر', url: 'https://...' }] (الرابط الفارغ لا يظهر)
@@ -124,9 +124,9 @@ window.SITE = {
         'تحسين المنظومة التقنية لجمعية أجر وعافية من خلال بناء مجموعة منصات تشمل منصة الإدارة، ومنصة التطوع، والموقع الرسمي، ومنصة تسجيل المرضى.',
       tasks: ['منصة الإدارة', 'منصة التطوع', 'الموقع الرسمي', 'منصة تسجيل المرضى'],
       cover: '',
-      // التفاصيل التقنية: بوابة الموظفين لمنصة تسجيل المرضى
+      // التفاصيل التقنية: بوابة الموظفين لطلبات المرضى
       stackNote:
-        'بوابة الموظفين لمنصة تسجيل المرضى: يراجع الموظف طلبات المرضى ويسندها ويغيّر حالاتها ويضيف ملاحظات داخلية وفق صلاحياته، ويتحقق الخادم من بيانات الطلب والموافقات قبل الحفظ.',
+        'بوابة للموظفين يراجعون فيها طلبات المرضى ويسندونها ويغيّرون حالاتها ويضيفون ملاحظات داخلية وفق صلاحياتهم، ويتحقق الخادم من بيانات الطلب والموافقات قبل الحفظ.',
       stack: [
         { label: 'الواجهة', value: 'Next.js 16 · React 19 · TypeScript 5 · Tailwind CSS 4 · Radix UI · Framer Motion' },
         { label: 'الخادم', value: 'Server Actions وRoute Handlers داخل تطبيق Next.js.' },
@@ -145,7 +145,7 @@ window.SITE = {
         { id: 'admin', title: 'منصة الإدارة', summary: '', tech: '', cover: '', images: [], previewUrl: '' },
         { id: 'volunteering', title: 'منصة التطوع', summary: '', tech: '', cover: '', images: [], previewUrl: '' },
         { id: 'website', title: 'الموقع الرسمي', summary: '', tech: '', cover: '', images: [], previewUrl: '' },
-        { id: 'patients', title: 'منصة تسجيل المرضى', summary: '', tech: 'Next.js 16 · PostgreSQL · Prisma 6', cover: '', images: [], previewUrl: '' },
+        { id: 'patients', title: 'منصة تسجيل المرضى', summary: '', tech: '', cover: '', images: [], previewUrl: '' },
       ],
     },
     {
