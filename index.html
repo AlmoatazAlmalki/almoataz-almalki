@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>المعتز المالكي | Almoataz Almalki</title>
+  <meta name="description" content="المعتز المالكي، رئيس قسم البرمجة في جمعية البيضاء للدعوة والإرشاد بالرياض. أحوّل الأفكار إلى منصات رقمية وحلول مدعومة بالذكاء الاصطناعي.">
+  <meta name="theme-color" content="#F3EFE6">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ar_SA">
+  <meta property="og:title" content="المعتز المالكي | Almoataz Almalki">
+  <meta property="og:description" content="أحوّل الأفكار إلى منصات رقمية وحلول مدعومة بالذكاء الاصطناعي.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kufam:wght@500;700;900&family=Readex+Pro:wght@300;400;500;600&display=swap">
+
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    (function (d) {
+      d.classList.replace('no-js', 'js');
+      try {
+        if (!sessionStorage.getItem('loader-seen') && !matchMedia('(prefers-reduced-motion: reduce)').matches && location.hash.indexOf('#/work/') !== 0) d.classList.add('is-loading');
+      } catch (e) {}
+    })(document.documentElement);
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
+
+  <!-- خلفية تتبدّل ألوانها بين الأقسام -->
+  <div class="backdrop" aria-hidden="true"></div>
+
+  <!-- شاشة التحميل الافتتاحية -->
+  <div class="loader" aria-hidden="true">
+    <div class="loader__name">
+      <span class="loader__ghost" data-loader-name></span>
+      <span class="loader__fill" data-loader-name></span>
+    </div>
+    <div class="loader__count"><span data-loader-count>٠</span>٪</div>
+  </div>
+
+  <!-- الترويسة -->
+  <header class="site-header" data-header>
+    <a class="brand" href="#top" data-scroll-top aria-label="العودة إلى أعلى الصفحة">
+      <span class="brand__mark" aria-hidden="true">م</span>
+      <span class="brand__name" data-brand-name></span>
+    </a>
+    <nav class="site-nav" aria-label="التنقل الرئيسي">
+      <a href="#works" data-nav="works">الأعمال</a>
+      <a href="#research" data-nav="research" data-requires="research">البحوث</a>
+      <a href="#about" data-nav="about">نبذة</a>
+      <a href="#contact" data-nav="contact">تواصل</a>
+    </nav>
+    <div class="header-tools">
+      <div class="progress-pill" aria-hidden="true">
+        <span class="progress-pill__fill" data-progress-fill></span>
+        <span class="progress-pill__label" data-progress-label>٠٪</span>
+      </div>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" data-menu-toggle>
+        <span class="menu-toggle__label">القائمة</span>
+        <span class="menu-toggle__icon" aria-hidden="true"><i></i><i></i></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- قائمة الجوال -->
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="القائمة" hidden data-menu>
+    <nav class="mobile-menu__nav" aria-label="قائمة الجوال">
+      <a href="#works" data-menu-link><span class="mobile-menu__index"></span>الأعمال</a>
+      <a href="#research" data-menu-link data-requires="research"><span class="mobile-menu__index"></span>البحوث</a>
+      <a href="#about" data-menu-link><span class="mobile-menu__index"></span>نبذة</a>
+      <a href="#contact" data-menu-link><span class="mobile-menu__index"></span>تواصل</a>
+    </nav>
+    <p class="mobile-menu__foot" data-menu-foot></p>
+  </div>
+
+  <main id="main">
+    <!-- الواجهة -->
+    <section class="hero" id="top" data-bg="paper" aria-labelledby="hero-name">
+      <div class="hero__inner">
+        <div class="hero__text">
+          <p class="hero__eyebrow" data-hero-title></p>
+          <h1 class="hero__name" id="hero-name" data-hero-name></h1>
+          <p class="hero__latin" lang="en" dir="ltr" data-hero-latin></p>
+          <p class="hero__headline" data-hero-headline></p>
+          <p class="hero__desc" data-hero-desc></p>
+          <div class="hero__actions">
+            <a class="btn btn--solid" href="#works" data-hero-cta>
+              <span>استكشف أعمالي</span>
+              <svg class="btn__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m0 0-6-6m6 6 6-6"/></svg>
+            </a>
+            <a class="btn btn--line" href="#contact">
+              <span>تواصل معي</span>
+            </a>
+          </div>
+        </div>
+        <div class="hero__visual" data-hero-visual></div>
+      </div>
+      <div class="marquee" data-marquee>
+        <div class="marquee__track" data-marquee-track></div>
+      </div>
+    </section>
+
+    <!-- الأعمال -->
+    <section class="works" id="works" data-bg="forest" aria-labelledby="works-title">
+      <div class="works__giant" aria-hidden="true"><span data-giant>أعمالي</span></div>
+      <header class="works__head">
+        <p class="section-label"><span class="section-label__dot" aria-hidden="true"></span>مختارات من الأعمال</p>
+        <h2 class="works__title" id="works-title" data-works-title>أعمالي</h2>
+        <p class="works__count" data-works-count></p>
+      </header>
+      <div class="works__list" data-works-list></div>
+    </section>
+
+    <!-- الهاكاثونات -->
+    <section class="hacks" id="hackathons" data-bg="forest" aria-labelledby="hacks-title" hidden data-requires="hacks">
+      <header class="hacks__head" data-reveal>
+        <p class="section-label"><span class="section-label__dot" aria-hidden="true"></span>الهاكاثونات</p>
+        <h2 class="hacks__title" id="hacks-title">مشاريع الهاكاثونات</h2>
+        <ul class="awards" aria-label="الهاكاثونات والمسابقات" data-awards></ul>
+      </header>
+      <div class="works__list hacks__list" data-hacks-list></div>
+    </section>
+
+    <!-- البحوث (تظهر عند إضافة بحوث في ملف المحتوى) -->
+    <section class="research" id="research" data-bg="paper" aria-labelledby="research-title" hidden data-requires="research">
+      <header class="research__head">
+        <p class="section-label"><span class="section-label__dot" aria-hidden="true"></span>اهتمامات بحثية</p>
+        <h2 class="research__title" id="research-title">البحوث</h2>
+        <p class="research__count" data-research-count></p>
+      </header>
+      <ol class="research__list" data-research-list></ol>
+    </section>
+
+    <!-- النبذة -->
+    <section class="about" id="about" data-bg="paper" aria-labelledby="about-title">
+      <p class="section-label"><span class="section-label__dot" aria-hidden="true"></span>نبذة مهنية</p>
+      <h2 class="visually-hidden" id="about-title">نبذة مهنية</h2>
+      <p class="about__statement" data-about-statement></p>
+      <ol class="capabilities" data-capabilities></ol>
+    </section>
+
+    <!-- التواصل -->
+    <section class="contact" id="contact" data-bg="saffron" aria-labelledby="contact-title">
+      <h2 class="contact__title" id="contact-title">
+        <span class="contact__line" data-cta-one></span>
+        <span class="contact__line contact__line--big" data-cta-two></span>
+      </h2>
+      <ul class="contact__channels" data-contact-list></ul>
+    </section>
+  </main>
+
+  <footer class="site-footer" data-bg="paper">
+    <p class="footer__giant" aria-hidden="true" data-footer-giant></p>
+    <div class="footer__bar">
+      <p class="footer__copy" data-footer-copy></p>
+      <ul class="footer__channels" data-footer-channels></ul>
+      <button class="footer__top" type="button" data-scroll-top>
+        <span>العودة للأعلى</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4m0 0-6 6m6-6 6 6"/></svg>
+      </button>
+    </div>
+  </footer>
+
+  <!-- تفاصيل المشروع -->
+  <div class="detail" role="dialog" aria-modal="true" aria-labelledby="detail-title" hidden data-detail>
+    <div class="detail__bar">
+      <button class="detail__back" type="button" data-detail-close>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m0 0-6-6m6 6-6 6"/></svg>
+        <span>العودة إلى الأعمال</span>
+      </button>
+      <div class="detail__pager">
+        <span class="detail__counter" data-detail-counter></span>
+        <button class="icon-btn" type="button" data-detail-prev aria-label="المشروع السابق">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m0 0-6-6m6 6-6 6"/></svg>
+        </button>
+        <button class="icon-btn" type="button" data-detail-next aria-label="المشروع التالي">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m0 0 6-6m-6 6 6 6"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="detail__scroll" data-detail-scroll>
+      <article class="detail__body" data-detail-body></article>
+    </div>
+  </div>
+
+  <!-- عارض الصور -->
+  <div class="lightbox" role="dialog" aria-modal="true" aria-label="عارض الصور" hidden data-lightbox>
+    <figure class="lightbox__figure">
+      <img class="lightbox__img" alt="" data-lightbox-img>
+      <figcaption class="lightbox__caption" data-lightbox-caption></figcaption>
+    </figure>
+    <div class="lightbox__ui">
+      <span class="lightbox__counter" data-lightbox-counter></span>
+      <button class="icon-btn icon-btn--light" type="button" data-lightbox-prev aria-label="الصورة السابقة">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m0 0-6-6m6 6-6 6"/></svg>
+      </button>
+      <button class="icon-btn icon-btn--light" type="button" data-lightbox-next aria-label="الصورة التالية">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m0 0 6-6m-6 6 6 6"/></svg>
+      </button>
+      <button class="icon-btn icon-btn--light" type="button" data-lightbox-close aria-label="إغلاق عارض الصور">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- مؤشر المرور على المشاريع (للكمبيوتر) -->
+  <div class="cursor-tag" aria-hidden="true" data-cursor><span>عرض</span></div>
+
+  <noscript><p class="noscript">يحتاج هذا الموقع إلى تفعيل JavaScript لعرض المحتوى.</p></noscript>
+
+  <script src="data/content.js"></script>
+  <script src="assets/js/art.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
